@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1698765432100,
+    "type": "income",
+    "category": "salary",
+    "amount": 5000.00,
+    "description": "Monthly salary payment",
+    "date": "2025-10-01T10:30:00.000Z"
+  },
+  {
+    "id": 1698765432101,
+    "type": "expense",
+    "category": "food",
+    "amount": 85.50,
+    "description": "Weekly grocery shopping",
+    "date": "2025-10-01T14:20:00.000Z"
+  },
+  {
+    "id": 1698765432102,
+    "type": "expense",
+    "category": "transport",
+    "amount": 45.00,
+    "description": "Monthly bus pass",
+    "date": "2025-10-01T16:15:00.000Z"
+  },
+  {
+    "id": 1698765432103,
+    "type": "income",
+    "category": "freelance",
+    "amount": 1200.00,
+    "description": "Web development project",
+    "date": "2025-10-02T09:00:00.000Z"
+  },
+  {
+    "id": 1698765432104,
+    "type": "expense",
+    "category": "entertainment",
+    "amount": 28.99,
+    "description": "Netflix subscription",
+    "date": "2025-10-02T12:30:00.000Z"
+  },
+  {
+    "id": 1698765432105,
+    "type": "expense",
+    "category": "utilities",
+    "amount": 120.00,
+    "description": "Electricity bill",
+    "date": "2025-10-02T15:45:00.000Z"
+  },
+  {
+    "id": 1698765432106,
+    "type": "income",
+    "category": "investment",
+    "amount": 300.00,
+    "description": "Dividend payment",
+    "date": "2025-10-03T08:15:00.000Z"
+  },
+  {
+    "id": 1698765432107,
+    "type": "expense",
+    "category": "food",
+    "amount": 35.75,
+    "description": "Restaurant dinner",
+    "date": "2025-10-03T19:30:00.000Z"
+  },
+  {
+    "id": 1698765432108,
+    "type": "expense",
+    "category": "transport",
+    "amount": 12.50,
+    "description": "Uber ride",
+    "date": "2025-10-03T20:45:00.000Z"
+  },
+  {
+    "id": 1698765432109,
+    "type": "expense",
+    "category": "entertainment",
+    "amount": 15.00,
+    "description": "Movie tickets",
+    "date": "2025-10-03T21:15:00.000Z"
+  }
+]
